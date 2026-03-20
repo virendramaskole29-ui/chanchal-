@@ -213,7 +213,7 @@ export const Checkout: React.FC = () => {
           <div>
             <div className="flex items-center gap-2 text-[#3A6B52] mb-2">
               <Leaf className="h-5 w-5" />
-              <span className="font-medium tracking-wide uppercase text-sm">Chanchal Ayurveda</span>
+              <span className="font-medium tracking-wide uppercase text-sm">Chanchal</span>
             </div>
             <h1 className="text-4xl md:text-5xl font-serif font-bold text-[#2C4C3B]">Secure Checkout</h1>
           </div>

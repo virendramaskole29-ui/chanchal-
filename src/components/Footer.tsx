@@ -76,7 +76,7 @@ export const Footer: React.FC = () => {
 
         <div className="mt-12 pt-8 border-t border-stone-800 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-stone-500">
-            &copy; {new Date().getFullYear()} Chanchal Ayurveda. All rights reserved.
+            &copy; {new Date().getFullYear()} Chanchal. All rights reserved.
           </p>
           <div className="flex space-x-4 text-sm text-stone-500">
             <Link to="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
